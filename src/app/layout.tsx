@@ -81,6 +81,10 @@ export default function RootLayout({
           name="google-site-verification"
           content="aL8htfno9gs-PSaUFB1Uq6my8gGJbqf2NL0ZqE-8x1w"
         />
+        <meta
+          name="business-profile-verification"
+          content="0mT55T_8tdgEDDkNSkB7pxY01pEOEEviiJvDyiqx0XE"
+        />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/icon.png" type="image/png" sizes="400x400" />
         <link rel="apple-touch-icon" href="/apple-icon.png" sizes="400x400" />
